@@ -1,0 +1,85 @@
+Java Mixed If-Else Practice – 25 Questions
+
+Level 1 – Easy
+1. User se ek number input lo aur check karo ki number positive, negative ya zero hai.
+
+2. User se age input lo. Age ke according print karo:
+- Below 13: Child
+- 13–19: Teenager
+- 20–59: Adult
+- 60+: Senior Citizen
+3. Three numbers input lo aur greatest number find karo.
+
+4. User se character input lo aur check karo ki woh vowel, consonant, digit ya special character hai.
+
+5. Student ke 3 subjects ke marks input lo. Agar kisi bhi subject mein marks 40 se kam hain to Fail, otherwise Pass.
+
+
+Level 2 – Intermediate
+
+6. ATM program banao. PIN verify karo, amount check karo aur sufficient balance hone par withdrawal karo.
+
+7. Electricity bill calculate karo:
+- 0–100 units: ₹2/unit
+- 101–200 units: ₹3/unit
+- Above 200 units: ₹5/unit
+8. User se year input lo aur check karo ki leap year hai ya nahi.
+
+9. Shopping amount input lo:
+- Below ₹1,000: No Discount
+- ₹1,000–₹4,999: 5%
+- ₹5,000–₹9,999: 10%
+- ₹10,000+: 20%
+10. Username aur password verify karke login system banao. Dono correct hone par login successful print karo.
+
+Level 3 – Challenging
+11. Student admission system:
+- 12th marks minimum 60%
+- Entrance marks minimum 50
+- Dono conditions satisfy hone par admission confirm karo.
+12. Bank loan eligibility:
+- Age minimum 21
+- Monthly salary minimum ₹25,000
+- Credit score minimum 700
+13. Three numbers input lo aur unhe ascending order mein print karo.
+
+14. Employee salary aur experience ke basis par bonus calculate karo:
+- Experience 5+ years: 20%
+- Experience 3–4 years: 10%
+- Experience below 3 years: 5%
+- Salary ₹15,000 se kam hai to bonus eligible nahi.
+15. Traffic signal program banao. Red, Yellow, Green ke according action print karo. Invalid signal bhi handle karo.
+
+Level 4 – Advanced Mixed Logic
+
+16. Check karo ki given character uppercase vowel, lowercase vowel, consonant, digit ya special character hai.
+
+17. Online shopping:
+- Amount ₹5,000+: 15% discount
+- Amount ₹2,000–₹4,999: 10% discount
+- Premium member ko additional 5% discount
+- Final amount calculate karo.
+18. Mobile recharge plan:
+- ₹0–₹199: Basic Plan
+- ₹200–₹499: Standard Plan
+- ₹500+: Premium Plan
+- Agar user 5G eligible hai to 5G benefit bhi show karo.
+19. Check karo ki triangle valid hai ya nahi. Valid hone par triangle Equilateral, Isosceles ya Scalene hai, identify karo.
+
+20. Date input lo (day, month, year) aur check karo ki date valid hai ya invalid.
+
+Level 5 – Real-World Projects
+
+21. Railway Ticket Booking: Age, available seats aur ticket category ke according ticket booking karo.
+
+22. College Grading System: 5 subjects ke marks lo, total, percentage, grade aur pass/fail calculate karo. Kisi bhi subject mein 40 se kam marks hone par fail.
+
+23. Insurance Eligibility: Age, salary aur medical fitness ke basis par eligibility check karo.
+
+24. ATM Menu System:
+- 1. Check Balance
+- 2. Deposit
+- 3. Withdraw
+- 4. Exit
+- PIN verification aur invalid input handling bhi add karo.
+25. Employee Payroll System: Basic salary, experience aur performance rating input lo. HRA, DA, bonus aur final salary calculate karo.

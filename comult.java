@@ -14,7 +14,6 @@ class new2
     }
 }
 
-
 public class comult {
     public static void main(String args[])
     {

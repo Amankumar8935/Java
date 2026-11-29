@@ -1,0 +1,96 @@
+Java Switch Statement – 30 Practice Questions
+
+
+Level 1: Basic Questions (Q1–Q5)
+1. User se 1–7 ke beech number input lo aur day name print karo.
+2. User se 1–12 ke beech month number input lo aur month name print karo.
+3. User se character input lo aur vowel ya consonant identify karo.
+4. User se number input lo (1–5) aur us number ko words mein print karo. Example: 1 → One.
+5. User se alphabet input lo aur check karo ki woh uppercase hai ya lowercase.
+
+
+Level 2: Basic to Intermediate (Q6–Q10)
+6. Simple calculator banao using +, -, *, /, %.
+7. User se grade (A, B, C, D, F) input lo aur grade description print karo.
+8. User se traffic signal color input lo: Red, Yellow, Green. Corresponding action print karo.
+9. User se season number (1–4) input lo aur season name print karo.
+10. User se currency code (INR, USD, EUR) input lo aur currency ka full name print karo.
+
+Level 3: Intermediate Questions (Q11–Q15)
+11. Menu-driven calculator banao:
+- 1. Additio
+- 2. Subtraction
+- 3. Multiplication
+- 4. Division
+12. Days in Month program banao. Month number input lo aur us month mein kitne days hain print karo. February ke liye leap year bhi consider karo.
+13. User se character input lo aur check karo ki woh vowel hai ya nahi. Uppercase aur lowercase dono handle karo.
+14. Food menu program banao:
+    - 1. Pizza ₹200
+    - 2. Burger ₹100
+    - 3. Sandwich ₹80
+    - 4. Coffee ₹50
+15. User se integer input lo aur number ke last digit ke according output print karo.
+
+Level 4: Advanced Questions (Q16–Q20)
+ 16. Nested Switch use karke country aur state selection program banao.
+17. Calculator banao jisme user multiple operations select kar sake aur Exit option bhi ho.
+18. Student result system banao using switch: grade ke basis par result description, remarks aur scholarship eligibility show karo.
+19. Bank account type selection banao: Savings, Current, Salary Account. Account type ke basis par features print karo.
+20. Mobile recharge plan selector banao:
+    - 1. ₹199 Basic
+    - 2. ₹299 Standard
+    - 3. ₹499 Premium
+    - 4. ₹699 Unlimited
+	
+	
+Level 5: Real-World Projects (Q21–Q25)
+
+21. ATM Management System
+- Check Balance
+- Deposit Money
+- Withdraw Money
+- Change PIN
+- Exit
+- PIN verification and balance validation.
+
+
+22. Restaurant Billing System
+- Food menu selection
+- Quantity input
+- Total bill calculation
+- Discount calculation
+- GST calculation
+- Final bill generation.
+
+23. Railway Reservation System
+- Train selection
+- Ticket category
+- Passenger details
+- Seat availability
+- Fare calculation
+- Booking confirmation.
+
+
+24. College Management Menu
+- Student Admission
+- Fee Payment
+- Check Result
+- Attendance
+- Exit.
+
+
+25. Mobile Recharge System
+- Select operator
+- Select recharge plan
+- Enter mobile number
+- Calculate recharge amount
+- Payment confirmation.
+
+
+
+Level 6: Expert Challenges (Q26–Q30)
+26. Library Management Menu: Issue Book, Return Book, Search Book, Fine Calculation.
+27. Hospital Management Menu: Patient Registration, Doctor Selection, Appointment, Billing.
+28. E-commerce Shopping Cart: Category Selection, Product Selection, Quantity, Discount, GST and Final Bill.
+29. Hotel Room Booking: Room Type, Number of Days, Food Facility, Discount and Total Bill.
+30. Banking Application: Account Type, Deposit, Withdrawal, Balance Enquiry, Transaction History and Exit.
